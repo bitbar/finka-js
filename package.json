@@ -66,5 +66,8 @@
     "> 4%",
     "Firefox ESR",
     "not dead"
-  ]
+  ],
+  "allowScripts": {
+    "fsevents": false
+  }
 }
